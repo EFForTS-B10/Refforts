@@ -308,6 +308,9 @@ lut0.yield.sum;NA;NA;variable;global;production;numeric;NA;NA;NA;NA;NA
 lut1.yield.sum;NA;NA;variable;global;production;numeric;NA;NA;NA;NA;NA
 lut0.yield.mean;NA;NA;variable;global;production;numeric;NA;NA;NA;NA;NA
 lut1.yield.mean;NA;NA;variable;global;production;numeric;NA;NA;NA;NA;NA
+p.age.mean;NA;NA;variable;global;production;numeric;NA;NA;NA;NA;NA
+p.age.lut0.mean;NA;NA;variable;global;production;numeric;NA;NA;NA;NA;NA
+p.age.lut1.mean;NA;NA;variable;global;production;numeric;NA;NA;NA;NA;NA
 hh.count;NA;NA;variable;global;household;numeric;NA;NA;NA;NA;NA
 hh.area.sum;NA;NA;variable;global;household;numeric;NA;NA;NA;NA;NA
 hh.area.mean;NA;NA;variable;global;household;numeric;NA;NA;NA;NA;NA
